@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DualSense Touchpad Guitar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i></span>DualSense Touchpad Guitar</div>
+  <div class="header-right"><span class="status" id="status"><b></b>Контроллер отключён</span><button class="connect" id="connect">Подключить DualSense <span>↗</span></button></div>
+</header>
+<main>
+  <section class="intro">
+    <div class="eyebrow"><span class="dash"></span> ВИРТУАЛЬНЫЙ ИНСТРУМЕНТ</div>
+    <h1>Гитара под пальцами<span>.</span></h1>
+    <p>Проводите по тачпаду, перебирайте струны и меняйте аккорды.</p>
+  </section>
+  <section class="instrument" aria-label="Гитарный гриф">
+    <div class="panel-top"><div class="section-title"><span class="icon-bars">≋</span> Гитарный гриф</div><span class="pill">6 СТРУН</span></div>
+    <div class="neck-wrap">
+      <div class="notes" id="notes"></div>
+      <div class="neck" id="neck" aria-label="Струны гитары"></div>
+    </div>
+    <div class="fret-labels" id="frets"></div>
+    <div class="instrument-foot"><span><i class="live-dot"></i> <span id="playing">Готово к игре</span></span><span id="tuningLabel">Стандартный строй · E A D G B E</span></div>
+  </section>
+  <div class="workspace">
+    <section class="card pad-card">
+      <div class="card-head"><div><div class="micro">01 / ИГРА</div><h2>Игровая площадка</h2></div><span class="small-tag">TOUCHPAD</span></div>
+      <div class="pad" id="pad" tabindex="0" role="application" aria-label="Игровая площадка. Двигайте указателем для игры.">
+        <div class="pad-center"><span class="finger">◎</span><strong>Проведите по площадке</strong><small>Вверх и вниз — струны · влево и вправо — лады</small></div>
+        <div class="cursor" id="cursor"></div>
+        <span class="pad-corner">✥</span>
+      </div>
+      <div class="hint"><span class="hint-icon">⌨</span><span>Также играйте мышью или клавишами <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> <kbd>G</kbd> <kbd>H</kbd></span></div>
+    </section>
+    <section class="card settings">
+      <div class="micro">02 / ЗВУК</div><h2>Настройки</h2>
+      <label class="field">Тембр<select id="tone"><option value="acoustic">Акустическая</option><option value="clean">Чистая электрогитара</option><option value="soft">Мягкая струна</option></select></label>
+      <label class="field">Аккорд<select id="chord"><option value="free">Свободная игра</option><option value="Em">Em — ми минор</option><option value="Am">Am — ля минор</option><option value="C">C — до мажор</option><option value="G">G — соль мажор</option><option value="D">D — ре мажор</option></select></label>
+      <label class="field volume"><span>Громкость <output id="volValue">65%</output></span><input id="volume" type="range" min="0" max="100" value="65"></label>
+    </section>
+  </div>
+  <section class="guide"><span class="guide-icon">?</span><div><strong>Как подключить контроллер</strong><p>Используйте Chrome или Edge на компьютере. Подключите DualSense по USB или Bluetooth, нажмите «Подключить DualSense» и выберите контроллер. Если касания недоступны, играйте на площадке мышью.</p></div></section>
+</main>
+<footer>DualSense Touchpad Guitar <span>·</span> Web Audio / WebHID</footer>
+<script src="app.js"></script>
+</body>
+</html>
+
