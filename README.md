@@ -1,38 +1,51 @@
 # DualSense Touchpad Guitar
 
-Виртуальная гитара в браузере. Играйте на тачпаде DualSense или DualSense Edge, мышью либо клавиатурой.
+> [!CAUTION]  
+> I created this project for myself using AI, but I thought some other people might want to try it out too. Site available by [this address](https://whynotix.github.io/dualsense-touchpad-guitar/)
 
-## Быстрый старт
+A virtual guitar you can play directly in your browser using your DualSense or DualSense Edge touchpad, mouse, or keyboard.
 
-1. Откройте сайт в Chrome или Edge на компьютере.
-2. Подключите контроллер по USB или Bluetooth.
-3. Нажмите **Подключить DualSense** и выберите контроллер в окне браузера.
-4. Проведите пальцем по тачпаду. На грифе подсветится сыгранная струна.
+## Quick Start
 
-Для подключения контроллера сайт должен быть открыт по HTTPS или через localhost. Для включения звука браузеру может понадобиться первый щелчок по площадке или струне.
+1. Open the website in Chrome or Edge on your computer.
+2. Connect your controller via USB or Bluetooth.
+3. Click **Connect DualSense** and select your controller from the browser's device list.
+4. Slide your finger across the touchpad. The string you're playing will light up on the fretboard.
 
-## Как играть
+**Note:** Controller connectivity requires HTTPS or localhost. Your browser may require an initial click on a string or the playing area to enable audio.
 
-- **Тачпад** — движение вверх и вниз перебирает струны. Движение влево и вправо выбирает лад от 0 до 12 в режиме свободной игры.
-- **Мышь или сенсорный экран** — нажмите на игровую площадку и проведите по ней. Можно также нажимать на струны грифа, выбирая лад по горизонтали.
-- **Клавиатура** — переключитесь на английскую раскладку. Клавиши `A S D F G H` играют от низкой до высокой струны. Цифры `0–9` выбирают лад.
+## How to Play
 
-## Настройки
+- **Touchpad** — Slide vertically to switch between strings. Slide horizontally to select a fret from 0 to 12 in Free Play mode.
+- **Mouse or Touchscreen** — Click or touch the playing area and drag to play. You can also click individual strings on the fretboard to select a fret.
+- **Keyboard** — Use `A`, `S`, `D`, `F`, `G`, and `H` to play strings from lowest to highest. Press `0–9` to select a fret.
 
-- **Тембр** — акустическая гитара, чистая электрогитара или мягкая струна.
-- **Аккорд** — выберите Em, Am, C, G или D и проведите поперёк струн. В этом режиме лады задаются аппликатурой аккорда, а заглушённые струны пропускаются.
-- **Громкость** — регулирует уровень звука.
+## Sound Settings
 
-## Если что-то не работает
+- **Tone** — Choose from Acoustic Guitar, Clean Electric Guitar, and Soft String.
+- **Chord** — Select Em, Am, C, G, or D and strum across the strings. Chord mode uses predefined fingerings and skips muted strings.
+- **Volume** — Adjust the output volume to your preference.
 
-**Контроллер не появился в списке.** Проверьте подключение к компьютеру и попробуйте Chrome или Edge. Если Bluetooth не помогает, подключите контроллер USB-кабелем с передачей данных. Поддержка зависит от ОС и браузера.
+## Troubleshooting
 
-**Касания не звучат.** Убедитесь, что контроллер выбран в окне подключения. Проверьте громкость сайта и компьютера. Попробуйте отключить контроллер на сайте и подключить его снова.
+**My controller doesn't appear in the device list.**  
+Check your controller connection and use Chrome or Edge. If Bluetooth doesn't work, try a USB data cable. Compatibility depends on your operating system and browser.
 
-**Звука нет даже при нажатии мышью.** Нажмите на струну, проверьте громкость сайта, вкладки и аудиоустройства.
+**The touchpad doesn't produce sound.**  
+Make sure you've selected your controller in the connection dialog. Check your volume settings, then disconnect and reconnect the controller on the website.
 
-Если WebHID недоступен, можно продолжить игру мышью или клавиатурой.
+**I can't hear any sound, even when clicking strings.**  
+Click a string to activate browser audio. Check your browser tab, system volume, and audio output device.
 
-## Локальный запуск
+**WebHID is unavailable.**  
+You can still play using your mouse, touchscreen, or keyboard.
 
-Для запуска из папки проекта установите Node.js и выполните `npm start`. Затем откройте http://localhost:8080 в браузере.
+## Local Development
+
+To run the project locally, install Node.js and execute the following command from the project directory.
+
+```bash
+npm start
+```
+
+Then open [http://localhost:8080](http://localhost:8080) in your browser.
